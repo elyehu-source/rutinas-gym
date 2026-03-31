@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Rutinas Pro",
+  "description": "Aplicación para preparadores físicos para crear rutinas de gimnasio personalizadas basadas en nivel, peso, talla, IMC, tipo de cuerpo y alimentación.",
+  "requestFramePermissions": []
+}
